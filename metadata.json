@@ -1,5 +1,5 @@
 {
-  "name": "QuantumPy 3.14 Simulator",
-  "description": "A web-based interface for the production-grade Python 3.14 Quantum Circuit Simulator, featuring circuit design, free-threaded simulation via Gemini, and result visualization.",
+  "name": "QuantiPY Quantum Circuit Lab",
+  "description": "Exact, offline-first complex state-vector quantum circuit simulator with interactive Bloch spheres, Von Neumann entanglement entropy, seeded Born-rule shot sampling, and OpenQASM 3.0 / Qiskit / Python 3.14 export.",
   "requestFramePermissions": []
 }
